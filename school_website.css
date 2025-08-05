@@ -1,0 +1,1131 @@
+
+        /* Basic Reset & Body Styles */
+        * {
+            box-sizing: border-box;
+        }
+
+body {
+    font-family: "Noto Sans Bengali", sans-serif;
+    background-color: #f8f8f8;
+    margin: 10px;
+    padding: 5px;
+
+}
+body h2 {
+    font-size: 22px;
+}
+body p {
+    font-size: 18px;
+    text-align: justify;
+}
+        /* Header Styles */
+        header {
+            display: flex; /* Flexbox ব্যবহার করা হয়েছে */
+            align-items: center; /* উল্লম্বভাবে মাঝখানে সারিবদ্ধ */
+            justify-content: center; /* অনুভূমিকভাবে মাঝখানে সারিবদ্ধ */
+            background-color: #003366;
+            color: white;
+            padding: 10px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header img {
+            height: 60px; /* লোগোর উচ্চতা */
+            margin-right: 15px;
+            border-radius: 50%;
+        }
+
+        header .header-content { /* নতুন কন্টেইনারের জন্য ক্লাস */
+            display: flex;
+            flex-direction: column; /* টেক্সট উল্লম্বভাবে সাজাতে */
+            align-items: center; /* header-content এর ভেতরের টেক্সটগুলোকে মাঝখানে সারিবদ্ধ করতে */
+        }
+
+        header p {
+            margin: 0; /* ডিফল্ট মার্জিন অপসারণ */
+            font-size: 14px; /* ফন্ট সাইজ */
+        }
+        
+        header h1 {
+            margin: 0; /* ডিফল্ট মার্জিন অপসারণ */
+            font-size: 28px;
+            white-space: nowrap; /* টেক্সট এক লাইনে রাখতে */
+        }
+
+        /* Navigation Bar Styles */
+        nav {
+            background-color: #0055a5;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content:space-between;
+            position: sticky;
+            top: 80px; /* হেডার এর উচ্চতার সাথে সামঞ্জস্যপূর্ণ */
+            z-index: 999;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 5px;
+            background-color: #0077cc;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #005fa3;
+        }
+        section {
+            padding: 5px 10px;
+        }
+/* সার্চ বক্স */
+.search-box {
+    display: flex;
+    align-items: center;
+    
+}
+.search-box input {
+    padding: 5px 10px;
+    border-radius: 20px 0 0 20px;
+    border: none;
+    outline: none;
+}
+.search-box button {
+    padding: 5px 10px;
+    border-radius: 0 20px 20px 0;
+    border: none;
+    background-color: #e67e22;
+    color: white;
+    cursor: pointer;
+}
+.search-box button:hover {
+    background-color: #d35400;
+}
+        /* Section Styles */
+        section {
+            padding-top:150px;
+            padding-bottom: 20px;
+            margin: 20px auto;
+            background: pink;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        #teachers {
+            width: 100%;
+            height: auto;
+            background-color: #FFDCDC;
+        }
+        /*শিক্ষক স্টাফ বাটন স্টাইল শুরু*/
+  .glow-btn {
+            background: linear-gradient(45deg, #4facfe, #00f2fe, #43e97b);
+            background-size: 300% 300%;
+            border: none;
+            color: white;
+            padding: 14px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 50px;
+            box-shadow: 0 0 15px rgba(79, 172, 254, 0.8);
+            transition: all 0.4s ease;
+            animation: gradientMove 4s ease infinite;
+        }
+        .glow-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(79, 172, 254, 1);
+        }
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        /*শিক্ষক স্টাফ বাটন স্টাইল শেষ*/
+        #results {
+            width: 100%;
+            height: auto;
+            background-color: #FCECDD;
+        }
+        /* Existing CSS for #results a */
+#results a {
+    display: block; /* লিঙ্কগুলোকে ব্লক-লেভেল এলিমেন্টে পরিণত করে যাতে তারা সম্পূর্ণ প্রস্থ নেয় */
+    background-color: #007bff; /* বোতামের পটভূমির রঙ */
+    color: white; /* লেখার রঙ সাদা */
+    padding: 12px 15px; /* ভেতরের দিকে প্যাডিং */
+    margin-bottom: 10px; /* নিচের দিকে মার্জিন যাতে একে অপরের থেকে আলাদা থাকে */
+    text-align: center; /* লেখা মাঝখানে রাখতে */
+    text-decoration: none; /* লেখার নিচে আন্ডারলাইন সরিয়ে ফেলা */
+    border-radius: 5px; /* গোলাকার কোণা */
+    transition: background-color 0.3s ease; /* হোভার করার সময় রঙের পরিবর্তন মসৃণ করতে */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* হালকা ছায়া যোগ করা */
+}
+
+#results a:hover {
+    background-color: #0056b3; /* হোভার করার সময় পটভূমির রঙ পরিবর্তন */
+    transform: translateY(-1px); /* হোভার করার সময় সামান্য উপরে উঠে আসার ইফেক্ট */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* হোভার করার সময় ছায়া আরও গাঢ় করা */
+}
+
+#results a:active {
+    background-color: #004085; /* ক্লিক করার সময় পটভূমির রঙ পরিবর্তন */
+    transform: translateY(0); /* ক্লিক করার সময় নিচে নেমে আসার ইফেক্ট */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); /* ক্লিক করার সময় ছায়া হালকা করা */
+}
+
+/* Existing CSS for #results button */
+#results button {
+    background-image: linear-gradient(to right, #6a11cb 0%, #2575fc 100%); /* নীল থেকে বেগুনী গ্রেডিয়েন্ট */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px; /* বেশি গোলাকার কোণা */
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold; /* লেখা গাঢ় */
+    margin-top: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* একটু গভীর ছায়া */
+    text-transform: uppercase; /* লেখা বড় হাতের অক্ষর */
+    letter-spacing: 1px; /* অক্ষরের মাঝে ফাঁকা স্থান */
+}
+
+#results button:hover {
+    background-image: linear-gradient(to right, #2575fc 0%, #6a11cb 100%); /* হোভার করলে গ্রেডিয়েন্ট দিক পরিবর্তন করবে */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#results button:active {
+    background-image: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/*Student section style start*/  
+/*Table style start*/
+
+/* টেবিল ও তথ্য দুই পাশে সাজানোর জন্য */
+.students-wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap; /* ছোট স্ক্রিনে নিচে চলে যাবে */
+    
+}
+
+.student_table {
+    flex: 1 1 350px;
+}
+
+#students {
+    flex: 1 1 350px;
+}
+
+/* বিদ্যালয়ের নাম ও শিরোনাম */
+.school-name {
+    font-size: 28px;
+    font-weight: bold;
+    color: #c0392b;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    text-align: center;
+}
+
+.school-address {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.title-underline {
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+    padding-bottom: 5px;
+    border-bottom: 3px solid red;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* টেবিল স্টাইল */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.603);
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px 14px;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(90deg, #ff6666, #ff9999);
+    color: white;
+    font-weight: bold;
+}
+
+tr:nth-child(even) { background-color: #f9f9f9; }
+tr:nth-child(odd) { background-color: #ffffff; }
+
+tr:hover {
+    background: linear-gradient(90deg, #ffe5e5, #fff);
+    transition: background 0.3s ease-in-out;
+}
+
+.total-row {
+    background: #ffcccc;
+    font-weight: bold;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+    }
+    thead tr { display: none; }
+    tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+        background: white;
+    }
+    td {
+        text-align: left;
+        padding-left: 50%;
+        position: relative;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+    td:before {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        width: 45%;
+        font-weight: bold;
+        color: #c0392b;
+    }
+    td:nth-of-type(1):before { content: "শ্রেণি"; }
+    td:nth-of-type(2):before { content: "ছেলে"; }
+    td:nth-of-type(3):before { content: "ছাত্রী"; }
+    td:nth-of-type(4):before { content: "সর্বমোট"; }
+}
+
+/* Dropdown সেকশন */
+#students h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    font-size: 24px;
+    text-decoration: underline;
+}
+
+.students_class-dropdown {
+    position: relative;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.students_dropbtn {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: white;
+    padding: 10px 12px;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.students_dropbtn:hover {
+    background: linear-gradient(135deg, #43a047, #1b5e20);
+    transform: translateY(-2px);
+}
+
+/* Tooltip for Class Info */
+.students_dropbtn::after {
+    content: attr(data-class-info);
+    visibility: hidden;
+    opacity: 0;
+    background: #2c3e50;
+    color: #fff;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    position: absolute;
+    left:50%;
+    bottom: 50px;
+    transform: translateX(-50%) translateY(5px);
+    white-space: nowrap;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 2;
+}
+
+.students_class-dropdown:hover .students_dropbtn::after {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.students_dropdown-content {
+    display: none;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    margin-top: 6px;
+    padding: 8px 0;
+}
+
+.students_class-dropdown:hover .students_dropdown-content {
+    display: block;
+}
+
+.students_dropdown-content a {
+    color: #2c3e50;
+    padding: 20px 18px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+}
+
+.students_dropdown-content a:hover {
+    background-color: #f1f8e9;
+}
+
+.branch-tooltip-text {
+    visibility: hidden;
+    opacity: 0;
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    position: absolute;
+    left: 0;
+    top:70%;
+    width: 100%;
+    font-size: 14px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    transform: translateY(10px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.download-link:hover .branch-tooltip-text {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Dropdown */
+@media (max-width: 600px) {
+    .students_dropbtn {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+    .students_dropdown-content a {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+    .branch-tooltip-text {
+        font-size: 13px;
+    }
+}
+/*Student section style end*/
+
+        #notices {
+            width: 100%;
+            height: auto;
+            background-color: whitesmoke;
+        }
+       /* Notices Section Styles */
+#notices ul {
+    list-style: none; /* ডিফল্ট বুলেট পয়েন্ট সরিয়ে দিন */
+    padding: 0; /* ডিফল্ট প্যাডিং সরিয়ে দিন */
+    margin: 0; /* ডিফল্ট মার্জিন সরিয়ে দিন */
+}
+
+#notices li {
+    background-color: #e6f7ff; /* প্রতিটি নোটিশের পটভূমির রঙ */
+    border: 1px solid #cce7ff; /* হালকা বর্ডার */
+    margin-bottom: 10px; /* প্রতিটি নোটিশের নিচে ফাঁকা স্থান */
+    border-radius: 8px; /* গোলাকার কোণা */
+    overflow: hidden; /* ভেতরের কন্টেন্ট কোণার বাইরে না যায় */
+    transition: all 0.3s ease; /* হোভার ইফেক্টের জন্য মসৃণ ট্রানজিশন */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* হালকা ছায়া */
+}
+
+#notices li:hover {
+    background-color: #d1edff; /* হোভার করলে পটভূমির রঙ হালকা নীল হবে */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* হোভার করলে ছায়া গাঢ় হবে */
+    transform: translateY(-2px); /* হোভার করলে সামান্য উপরে উঠে আসবে */
+}
+
+#notices li a {
+    display: block; /* লিঙ্কটিকে সম্পূর্ণ স্থানের ব্লক হিসেবে দেখাবে */
+    padding: 15px 20px; /* লিঙ্কের ভেতরের প্যাডিং */
+    color: #0056b3; /* লিঙ্কের লেখার রঙ */
+    text-decoration: none; /* আন্ডারলাইন সরিয়ে দিন */
+    font-weight: bold; /* লেখা গাঢ় করুন */
+    font-size: 16px; /* ফন্টের আকার */
+    transition: color 0.3s ease; /* হোভার করার সময় লেখার রঙের পরিবর্তনের জন্য */
+}
+
+#notices li a:hover {
+    color: #003366; /* হোভার করলে লেখার রঙ আরও গাঢ় হবে */
+}
+
+/* আইকন যুক্ত করতে পারেন (ঐচ্ছিক) */
+#notices li a[download]::before { /* ডাউনলোড লিঙ্কের জন্য আইকন */
+    content: "⬇️ "; /* ডাউনলোডের আইকন */
+    font-size: 14px;
+    margin-right: 5px;
+    opacity: 0.7;
+}
+
+#notices li a:not([download])::before { /* সাধারণ লিঙ্কের জন্য আইকন (যদি ডাউনলোড না হয়) */
+    content: "🔗 "; /* লিঙ্কের আইকন */
+    font-size: 14px;
+    margin-right: 5px;
+    opacity: 0.7;
+}
+
+/* যদি নোটিশ বোর্ডের লাইন হাইট আগের চেয়ে বেশি করতে চান */
+#notices {
+    line-height: 1.8; /* লাইনের উচ্চতা বাড়াতে */
+}
+.marquee {
+  width: 100%;             
+  overflow: hidden;        
+  white-space: nowrap;     
+  box-sizing: border-box;
+  background: #ECECBB;        /* ব্যাকগ্রাউন্ড */
+  color: #932F67;             /* টেক্সট কালার */
+  padding: 10px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;      
+  animation: marquee 30s linear infinite; /* গতি (speed) নিয়ন্ত্রণ করতে সময় বাড়ান/কমান */
+}
+
+.marquee:hover span {
+  animation-play-state: paused; /* Hover করলে থামবে */
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Styles for Notices Section Dropdown (Scholarship Lists) */
+.notice-dropdown-item {
+    background-color: transparent; /* Li-এর নিজস্ব ব্যাকগ্রাউন্ড সরান */
+    border: none; /* Li-এর বর্ডার সরান */
+    box-shadow: none; /* Li-এর শ্যাডো সরান */
+    margin-bottom: 10px; /* অন্যান্য নোটিশের সাথে সামঞ্জস্য বজায় রাখতে */
+    padding: 0;
+    overflow: visible; /* ড্রপডাউন দেখানোর জন্য */
+    transform: none; /* হোভার ট্রান্সফর্ম সরাবে */
+}
+
+.notice-dropdown {
+    position: relative;
+    display: block; /* সম্পূর্ণ প্রস্থ নেবে */
+    width: 100%; /* Li এর সম্পূর্ণ প্রস্থ নেবে */
+}
+
+.notice-dropbtn {
+    background-color: #007bff; /* বোতামের পটভূমির রঙ */
+    color: white; /* লেখার রঙ সাদা */
+    padding: 15px 20px; /* বোতামের ভেতরের স্থান */
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* বোতামের গোলাকার কোণা */
+    width: 100%; /* বোতাম সম্পূর্ণ প্রস্থ নেবে */
+    text-align: left; /* লেখা বামদিকে */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.notice-dropbtn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.notice-dropdown-content {
+    display: none; /* ডিফল্টভাবে লুকানো থাকবে */
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 100%; /* বোতামের সমান প্রস্থ নেবে */
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; /* অন্যান্য উপাদানের উপরে দেখানোর জন্য */
+    border-radius: 5px;
+    overflow: hidden;
+    left: 0; /* বোতামের বাম প্রান্ত থেকে শুরু হবে */
+    margin-top: 5px; /* বোতামের নিচ থেকে কিছুটা ফাঁকা স্থান */
+}
+
+.notice-dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #ddd; /* প্রতিটি লিঙ্কের নিচে বর্ডার */
+    transition: background-color 0.2s ease, color 0.2s ease;
+    font-size: 15px;
+    box-shadow: none; /* Li এর শ্যাডো সরাবে */
+    margin: 0; /* Li এর মার্জিন সরাবে */
+}
+
+.notice-dropdown-content a:last-child {
+    border-bottom: none; /* শেষ লিঙ্কের বর্ডার থাকবে না */
+}
+
+.notice-dropdown-content a:hover {
+    background-color: #e0f2f7; /* হোভার করলে হালকা নীল */
+    color: #0056b3; /* হোভার করলে লেখার রঙ গাঢ় নীল */
+}
+
+/* Show the dropdown menu on hover */
+.notice-dropdown:hover .notice-dropdown-content {
+    display: block;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .notice-dropdown {
+        width: 100%;
+    }
+
+    .notice-dropbtn {
+        width: 100%;
+    }
+
+    .notice-dropdown-content {
+        position: static; /* ছোট স্ক্রিনে স্ট্যাটিক পজিশন যাতে স্ক্রলযোগ্য হয় */
+        width: 100%;
+        box-shadow: none;
+        border-top: 1px solid #eee;
+        margin-top: 0;
+    }
+}
+
+/*Image gallery style start*/
+        #/* গ্যালারি সেকশনের শিরোনাম */
+    #gallery h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* মূল গ্যালারি কন্টেইনার */
+.gallery {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ছবির স্টাইল */
+.gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Overlay */
+.gallery .desc {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.6); /* আধা কালো */
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    opacity: 0; /* প্রথমে লুকানো */
+    transform: translateY(100%);
+    transition: all 0.4s ease;
+}
+
+/* Hover এ Overlay দেখা যাবে */
+.gallery:hover .desc {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* responsive */
+.responsive {
+    padding: 6px;
+    float: left;
+    width: 24.99999%;
+}
+
+@media screen and (max-width: 900px) {
+    .responsive {
+        width: 49.99999%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .responsive {
+        width: 100%;
+    }
+}
+
+/* clearfix */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+/*Image gallery style end*/
+
+        #admission {
+            width: 100%;
+            height: auto;
+            background-color: #DCCFC0;
+        }
+        #contact {
+            width: 100%;
+            height: auto;
+            background-color: #799EFF;
+        }
+        h2 {
+            color: #003366;
+        }
+
+        
+
+        /* Download Link Styles */
+        .download-link {
+            display: block;
+            margin: 5px 0;
+        }
+
+        /* Form Element Styles */
+        form input,
+        form textarea,
+        form select,
+        form button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        form button {
+            background-color: #003366;
+            color: white;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #005fa3;
+        }
+
+        /* Dropdown Button Style */
+        .dropbtn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 16px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        /* Dropdown Container */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            width: 250px;
+        }
+
+        .dropdown-content a {
+            position: relative; /* এটি যোগ করতে হবে যেন tooltip এর পজিশনিং ঠিক থাকে */
+            padding: 0; /* padding রিমুভ করে ভিতরের div-এ দিতে হবে */
+        }
+
+        .dropdown-content .tooltip {
+            padding: 12px 16px; /* লিংক এর padding এখানে নিয়ে আসা হয়েছে */
+            display: block; /* পুরো প্রস্থ জুড়ে দেখাতে */
+            width: 100%;
+        }
+
+        /* Dropdown Content (main menu) */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 250px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            left: 0;
+        }
+
+        .dropdown-content ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .dropdown-content ul li {
+            position: relative;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            white-space: nowrap;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Show the main dropdown menu on hover */
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Change button color on hover */
+        .dropdown:hover .dropbtn {
+            background-color: #3e8e41;
+        }
+
+        /* Nested Dropdown Styles */
+        .dropdown-content ul ul {
+            display: none;
+            position: static;
+            background-color: #e0e0e0;
+            margin-left: 15px;
+            box-shadow: none;
+            min-width: 100%;
+        }
+
+        /* Show nested dropdown on hover of parent list item */
+        .dropdown-content ul li:hover > ul {
+            display: block;
+        }
+
+        /* Style for nested links */
+        .dropdown-content ul ul a {
+            padding-left: 30px;
+        }
+        div.gallery {
+            border: 1px solid #ccc;
+        }
+
+        div.gallery:hover {
+            border: 1px solid #777;
+        }
+
+        div.gallery img {
+            width: 100%;
+            height: auto;
+        }
+
+        div.desc {
+            padding: 15px;
+            text-align: center;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .responsive {
+            padding: 0 6px;
+            float: left;
+            width: 24.99999%;
+        }
+
+        @media only screen and (max-width: 700px) {
+            .responsive {
+                width: 49.99999%;
+                margin: 6px 0;
+            }
+        }
+
+        @media only screen and (max-width: 500px) {
+            .responsive {
+                width: 100%;
+            }
+        }
+        /* Clearfix to ensure sections don't float beside each other */
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+        
+        .choose {
+            background-color: #04AA6D; /* Green */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            -webkit-transition-duration: 0.4s; /* Safari */
+            transition-duration: 0.4s;
+        }
+
+        .choose {
+            box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+        }
+
+        .choose:hover {
+            box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24),0 17px 50px 0 rgba(0,0,0,0.19);
+        }
+        
+        .subbtn1 {
+            display: block;        /* ব্লক এলিমেন্ট বানানো */
+            margin: 10px auto;     /* উপরে-নিচে 10px, ডানে-বামে auto = সেন্টার */
+            border-radius: 4px;
+            background-color: #f4511e;
+            border: none;
+            color: #FFFFFF;
+            font-size: 20px;
+            padding: 10px;
+            width: 50%;
+            transition: all 0.5s;
+            cursor: pointer;
+        }
+
+        .subbtn1 span {
+            cursor: pointer;
+            display: inline-block;
+            position: relative;
+            transition: 0.5s;
+        }
+
+        .subbtn1 span:after {
+            content: '\00bb';
+            position: absolute;
+            opacity: 0;
+            top: 0;
+            right: -20px;
+            transition: 0.5s;
+        }
+
+        .subbtn1:hover span {
+            padding-right: 25px;
+        }
+
+        .subbtn1:hover span:after {
+            opacity: 1;
+            right: 0;
+        }
+
+        .subbtn {
+            display: inline-block;
+            padding: 15px 25px;
+            font-size: 24px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff;
+            background-color: #04AA6D;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 9px #999;
+        }
+        .subbtn:hover {background-color: #3e8e41}
+        .subbtn:active {
+            background-color: #3e8e41;
+            box-shadow: 0 5px #666;
+            transform: translateY(4px);
+        }
+
+       /* Contact Section Styles */
+#contact {
+    padding: 60px 20px;
+    background-color: #f0f2f5;
+}
+
+#contact h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 40px;
+    font-size: 2.8em;
+    font-weight: 600;
+}
+#contact p {
+    text-align: left;
+    color: black;
+    margin-bottom: 10px;
+    font-size: 1.em;
+    font-weight: 600;
+}
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-column {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    flex: 1 1 450px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-column:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.contact-column h3 {
+    color: #0055a5;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #e9ecef;
+    padding-bottom: 10px;
+}
+
+.address-column p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.map-column iframe {
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+/* Responsive design for small screens */
+@media (max-width: 768px) {
+    #contact h2 {
+        font-size: 2em;
+    }
+    .contact-container {
+        flex-direction: column;
+    }
+    .contact-column {
+        width: 100%;
+        max-width: none;
+    }
+}
+        /* Footer and Tooltip Styles */
+        .footer {
+            width: 100%;
+            height: auto;
+            background: #DEDEA7;
+            text-align: center;
+            padding: 12px;
+            font-family: Arial, sans-serif;
+            color: #333;
+            border-top: 2px solid #ccc;
+        }
+.footer p {
+    font-size: 16px;
+    text-align: center;
+}
+        .tooltip {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .tooltip em {
+            font-style: normal;
+            color: #640D5F;
+        }
+
+        .tooltiptext {
+            visibility: hidden;
+            opacity: 0;
+            background-color: #A3B763;
+            color: #191919;
+            text-align: left;
+            padding: 12px;
+            border-radius: 8px;
+            position: absolute;
+            bottom: 130%;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: pre-line;
+            z-index: 1;
+            width: max-content;
+            max-width: 300px;
+            font-size: 14px;
+            line-height: 1.4;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+            transform: translateX(-50%) translateY(-5px);
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+            header {
+                flex-direction: column;
+                text-align: center;
+                align-items: center; /* ছোট স্ক্রিনে সেন্টার করতে */
+            }
+            header .header-content {
+                align-items: center; /* ছোট স্ক্রিনে টেক্সট সেন্টার করতে */
+            }
+        }
+    
